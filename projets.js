@@ -9,6 +9,13 @@ const PROJETS = [
     description: "Projet de cours de bases de données. Je pars de la base World de MySQL, avec des scripts SQL pour la modifier, une modélisation Merise (MCD, MLD, MPD) et la création d'une nouvelle base, NewWorld.",
     technos: ["MySQL", "SQL", "Merise"],
     lien: ""
+  },
+  {
+    categorie: "web",
+    titre: "Projet cinéma",
+    description: "En cours. Projet de cours de développement web (1WEB) : créer la page d'un cinéma en HTML et CSS, avec mes premiers pas en JavaScript.",
+    technos: ["HTML", "CSS", "JavaScript", "Vite"],
+    lien: ""
   }
 ];
 
