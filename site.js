@@ -12,7 +12,7 @@ const du = id => PROJETS.filter(p => p.categorie === id);
 const nb = n => n ? `${n} projet${n > 1 ? "s" : ""}` : "Bientôt";
 
 const recherche = `<section><h2 class="anime">Ce que je recherche</h2><div class="deux">
-<div class="anime"><h3>Un stage</h3><p>Entre deux et trois mois.</p></div>
+<div class="anime"><h3>Un stage</h3><p>De deux à trois mois, à partir du 7 juin 2027.</p></div>
 <div class="anime" style="--d:1"><h3>Une alternance</h3><p>Pour l'année prochaine, après mon Bachelor 1.</p></div></div></section>`;
 
 function contact(){
@@ -24,7 +24,7 @@ function contact(){
 }
 function accueil(){
   return `<section class="hero"><div>${photo}<h1>Gabriel Maugalem</h1>
-<p>Étudiant en première année à SUPINFO Paris. Je cherche un stage de deux à trois mois, puis une alternance pour l'année prochaine.</p>
+<p>Étudiant en première année à SUPINFO Paris. Je cherche un stage de deux à trois mois dès le 7 juin 2027, puis une alternance pour l'année prochaine.</p>
 <div class="actions"><a class="btn" href="#categories" data-vers="categories">Voir mes projets</a><a class="btn second" href="#moi">En savoir plus sur moi</a></div></div>
 <div class="cine" aria-hidden="true"><div class="faisceau"></div><div class="ecran">${CATS.map((c,i) => `<div class="plan" style="--c:${c.c};--i:${i}">${c.icone}${c.court||c.nom}</div>`).join("")}</div></div></section>
 <section id="categories"><h2 class="anime">Explorer</h2><div class="grille">${[...CATS,MOI].map((c,i) => `<a class="tuile" href="#${c.id}" style="--c:${c.c}">${c.icone}<h3>${c.nom}</h3><span>${c === MOI ? "Mon parcours" : nb(du(c.id).length)}</span></a>`).join("")}</div></section>

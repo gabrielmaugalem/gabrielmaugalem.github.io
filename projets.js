@@ -30,7 +30,7 @@ const COMPETENCES = [
 // CV : dépose cv.pdf dans ce dépôt, puis écris "cv.pdf"
 const CONTACTS = {
   "LinkedIn": "",
-  "Mon CV": "",
-  "E-mail": "",
+  "Mon CV": "cv.pdf",
+  "E-mail": "maugalem.gabriel@yahoo.com",
   "GitHub": "https://github.com/gabrielmaugalem"
 };
