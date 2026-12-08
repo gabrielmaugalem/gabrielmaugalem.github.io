@@ -6,6 +6,7 @@ const CATS = [
   {id:"reseau", nom:"Réseau et cybersécurité", court:"Réseau", c:"#c3a1ff", icone:I('<path d="M24 4l17 6v12c0 11-7 18-17 22C14 40 7 33 7 22V10zM16 23l6 6 11-12"/>')}
 ];
 const MOI = {id:"moi", nom:"À propos de moi", c:"#ffd866", icone:I('<circle cx="24" cy="16" r="9"/><path d="M6 43c2-10 9-14 18-14s16 4 18 14"/>')};
+const photo = `<img class="photo" src="photo.jpg" width="144" height="144" alt="Photo de Gabriel Maugalem">`;
 const esc = s => String(s).replace(/[&<>"']/g, x => `&#${x.charCodeAt(0)};`);
 const du = id => PROJETS.filter(p => p.categorie === id);
 const nb = n => n ? `${n} projet${n > 1 ? "s" : ""}` : "Bientôt";
@@ -22,7 +23,7 @@ function contact(){
   return `<section id="contact"><h2 class="anime">Me contacter</h2><div class="actions anime">${liens}</div></section>`;
 }
 function accueil(){
-  return `<section class="hero"><div><h1>Gabriel Maugalem</h1>
+  return `<section class="hero"><div>${photo}<h1>Gabriel Maugalem</h1>
 <p>Étudiant en première année à SUPINFO Paris. Je cherche un stage de deux à trois mois, puis une alternance pour l'année prochaine.</p>
 <div class="actions"><a class="btn" href="#categories" data-vers="categories">Voir mes projets</a><a class="btn second" href="#moi">En savoir plus sur moi</a></div></div>
 <div class="cine" aria-hidden="true"><div class="faisceau"></div><div class="ecran">${CATS.map((c,i) => `<div class="plan" style="--c:${c.c};--i:${i}">${c.icone}${c.court||c.nom}</div>`).join("")}</div></div></section>
@@ -31,7 +32,7 @@ function accueil(){
 ${recherche}${contact()}`;
 }
 function moi(){
-  return `<section class="titre" style="--c:${MOI.c}">${MOI.icone}<h1>${MOI.nom}</h1></section>
+  return `<section class="titre" style="--c:${MOI.c}">${photo}<h1>${MOI.nom}</h1></section>
 <section class="texte"><p>Je m'appelle Gabriel Maugalem. Je suis en Bachelor 1 (2026/2027) à SUPINFO, école d'experts en informatique, sur le campus de Paris.</p>
 <p>En dehors des cours, j'aime le sport, les jeux vidéo et le cinéma.</p></section>${recherche}${contact()}`;
 }
