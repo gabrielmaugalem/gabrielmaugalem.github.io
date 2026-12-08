@@ -4,81 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gabriel Maugalem, portfolio</title>
-<meta name="description" content="Les projets de Gabriel Maugalem, étudiant en informatique.">
+<meta name="description" content="Gabriel Maugalem, étudiant à SUPINFO Paris, cherche un stage et une alternance en informatique.">
 <meta property="og:title" content="Gabriel Maugalem, portfolio">
-<meta property="og:description" content="Mes projets d'étudiant en informatique.">
-<meta property="og:type" content="website">
+<meta property="og:description" content="Étudiant à SUPINFO Paris, je cherche un stage et une alternance.">
 <meta property="og:url" content="https://gabrielmaugalem.github.io/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23432bb0'/><ellipse cx='16' cy='16' rx='10' ry='6' fill='%23ffcd3c'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--fond:#e8e7f4;--feuille:#fff;--encre:#1d1640;--violet:#432bb0;--jaune:#ffcd3c;--doux:#544d78}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--fond);color:var(--encre);font:400 1.125rem/1.55 "Bricolage Grotesque",system-ui,sans-serif}
-.page{max-width:64rem;margin:0 auto;padding:clamp(2rem,6vw,5rem) clamp(1.25rem,4vw,3rem)}
-h1{font-weight:800;font-size:clamp(3rem,11vw,7.5rem);line-height:.9;letter-spacing:-.04em;margin:0 0 1.5rem}
-.intro{font-size:1.375rem;line-height:1.4;max-width:34rem;margin:0 0 1.5rem}
-a{color:var(--violet);text-underline-offset:.2em}
-a:focus-visible{outline:3px solid var(--violet);outline-offset:4px}
-.liens{display:flex;flex-wrap:wrap;gap:.75rem;margin:0;padding:0;list-style:none}
-.liens a{display:block;padding:.6rem 1.25rem;background:var(--violet);color:#fff;font-weight:600;text-decoration:none;border-radius:4px}
-.liens a:hover{background:var(--encre)}
-/* Schéma Merise : entités rectangulaires, associations ovales, cardinalités */
-.mcd{display:flex;align-items:center;margin:clamp(3rem,7vw,5rem) 0}
-.entite{flex:none;border:2px solid var(--encre);background:var(--feuille);border-radius:4px;overflow:hidden;color:inherit;text-decoration:none}
-.entite b{display:block;background:var(--encre);color:#fff;padding:.35rem 1rem;font-weight:600}
-.entite span{display:block;padding:.5rem 1rem;font-size:1rem}
-a.entite:hover b{background:var(--violet)}
-.trait{flex:1;min-width:2.5rem;border-top:2px solid var(--encre);position:relative}
-.trait i{position:absolute;top:-1.9rem;left:0;right:0;text-align:center;font-style:normal;font-size:.95rem;color:var(--doux)}
-.asso{flex:none;background:var(--jaune);border:2px solid var(--encre);border-radius:50%;padding:.9rem 1.5rem;font-weight:600}
-h2{font-weight:800;font-size:2.25rem;letter-spacing:-.02em;line-height:1.1;margin:0 0 1.5rem}
-.projet{background:var(--feuille);border:2px solid var(--encre);border-radius:4px;overflow:hidden;margin-bottom:1.5rem}
-.projet h3{margin:0;background:var(--encre);color:#fff;padding:.75rem 1.5rem;font-size:1.5rem;font-weight:600}
-.corps{padding:1.25rem 1.5rem 1.5rem}
-.corps p{margin:0 0 1rem;max-width:40rem}
-.technos{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
-.technos li{background:var(--jaune);border-radius:50%;padding:.35rem 1.1rem;font-size:1rem;font-weight:600}
-.corps>a{display:inline-block;margin-top:1rem;font-weight:600}
-@media(max-width:40rem){
-.mcd{flex-direction:column}
-.trait{flex:none;min-width:0;height:2.75rem;border-top:0;border-left:2px solid var(--encre)}
-.trait i{top:.5rem;left:.75rem;right:auto;white-space:nowrap}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230b1445'/><path d='M8 7l17 9-17 9z' fill='%23ffd866'/></svg>">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="page">
-<h1>Gabriel Maugalem</h1>
-<p class="intro">Étudiant en informatique, je découvre le développement et les bases de données. Voici ce que je construis.</p>
-<ul class="liens" id="liens"></ul>
-<div class="mcd" role="group" aria-label="Schéma : un étudiant réalise des projets">
-<div class="entite"><b>Étudiant</b><span>Gabriel</span></div>
-<div class="trait" aria-hidden="true"><i>1,n</i></div>
-<div class="asso">réalise</div>
-<div class="trait" aria-hidden="true"><i>1,n</i></div>
-<a class="entite" href="#projets"><b>Projet</b><span>Voir mes projets</span></a>
-</div>
-<section id="projets"><h2>Mes projets</h2><div id="liste"></div>
-<noscript>Active JavaScript pour voir les projets, ou consulte <a href="https://github.com/gabrielmaugalem">mon GitHub</a>.</noscript></section>
-</main>
+<header><nav aria-label="Menu principal" id="menu"></nav></header>
+<main id="app" tabindex="-1"><noscript><p>Active JavaScript pour voir ce site, ou va sur <a href="https://github.com/gabrielmaugalem">mon GitHub</a>.</p></noscript></main>
+<footer><p>Gabriel Maugalem, Paris</p></footer>
 <script src="projets.js"></script>
-<script>
-function el(tag, texte, parent, classe){const e=document.createElement(tag);if(texte)e.textContent=texte;if(classe)e.className=classe;parent.append(e);return e}
-for(const [nom,url] of Object.entries(LIENS)) if(url) el("a",nom,el("li","",document.getElementById("liens"))).href=url;
-for(const p of PROJETS){
-  const a=el("article","",document.getElementById("liste"),"projet");
-  el("h3",p.titre,a);
-  const c=el("div","",a,"corps");
-  el("p",p.description,c);
-  const t=el("ul","",c,"technos");
-  for(const x of p.technos) el("li",x,t);
-  if(p.lien) el("a","Voir le projet",c).href=p.lien;
-}
-</script>
+<script src="site.js"></script>
 </body>
 </html>
