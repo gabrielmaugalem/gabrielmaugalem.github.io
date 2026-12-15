@@ -58,7 +58,7 @@ svg{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-lin
 .projet p{max-width:42rem;margin:.75rem 0 1.25rem}
 .technos{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0}
 .technos li{background:var(--c);color:var(--nuit);font-weight:700;font-size:1rem;padding:.2rem .9rem;border-radius:99px}
-.projet .btn{margin-top:1.5rem}
+.projet .actions .btn{margin-top:0}
 .vide p{color:var(--doux);margin:.5rem 0 1.5rem}
 .texte p{max-width:40rem;margin-bottom:1rem;font-size:1.2rem}
 /* Apparition au défilement */

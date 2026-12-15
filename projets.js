@@ -1,7 +1,8 @@
 // ===== TES PROJETS =====
 // Pour en ajouter un : copie un bloc { ... }, colle-le à la suite avec une virgule entre les deux.
 // categorie : "bdd", "web", "prog" ou "reseau"
-// lien : "" si le projet n'est pas en ligne
+// lien : le dépôt GitHub ("" si aucun)
+// site : l'adresse du site en ligne (facultatif)
 const PROJETS = [
   {
     categorie: "bdd",
@@ -15,7 +16,8 @@ const PROJETS = [
     titre: "Projet cinéma",
     description: "Mini-projet de cours (1WEB), en binôme avec Adem Bourki. Un site de films relié à l'API OMDb : une page d'accueil avec des films à charger au fur et à mesure, une recherche par titre et une fiche détaillée pour chaque film.",
     technos: ["HTML", "CSS", "JavaScript", "API OMDb"],
-    lien: "https://github.com/adembourki/mini-projet-cinema-1WEB1----G.MAUGALEM-et-A.BOURKI"
+    lien: "https://github.com/adembourki/mini-projet-cinema-1WEB1----G.MAUGALEM-et-A.BOURKI",
+    site: "projets/cinema/code/index.html"
   }
 ];
 
