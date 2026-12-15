@@ -18,7 +18,7 @@ const recherche = `<section><h2 class="anime">Ce que je recherche</h2><div class
 function contact(){
   const liens = Object.entries(CONTACTS).filter(x => x[1]).map(([n,u],i) => {
     if(/^[^/:]+@/.test(u)) u = "mailto:" + u;
-    return `<a class="btn ${i ? "second" : ""}" href="${esc(u)}">${esc(n)}</a>`;
+    return `<a class="btn ${i ? "second" : ""}" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`;
   }).join("");
   return `<section id="contact"><h2 class="anime">Me contacter</h2><div class="actions anime">${liens}</div></section>`;
 }
