@@ -13,9 +13,9 @@ const PROJETS = [
   {
     categorie: "web",
     titre: "Projet cinéma",
-    description: "En cours. Projet de cours de développement web (1WEB) : créer la page d'un cinéma en HTML et CSS, avec mes premiers pas en JavaScript.",
-    technos: ["HTML", "CSS", "JavaScript", "Vite"],
-    lien: ""
+    description: "Mini-projet de cours (1WEB), en binôme avec Adem Bourki. Un site de films relié à l'API OMDb : une page d'accueil avec des films à charger au fur et à mesure, une recherche par titre et une fiche détaillée pour chaque film.",
+    technos: ["HTML", "CSS", "JavaScript", "API OMDb"],
+    lien: "https://github.com/adembourki/mini-projet-cinema-1WEB1----G.MAUGALEM-et-A.BOURKI"
   }
 ];
 
