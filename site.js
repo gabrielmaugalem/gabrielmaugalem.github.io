@@ -34,7 +34,7 @@ ${recherche}${contact()}`;
 function moi(){
   return `<section class="titre" style="--c:${MOI.c}">${photo}<h1>${MOI.nom}</h1></section>
 <section class="texte"><p>Je m'appelle Gabriel Maugalem. Je suis en Bachelor 1 (2026/2027) à SUPINFO, école d'experts en informatique, sur le campus de Paris.</p>
-<p>Je fais partie de la team ambassadeurs de SUPINFO.</p>
+<p>Je fais aussi partie de la team ambassadeurs de SUPINFO : j'accueille les visiteurs lors des journées portes ouvertes et je représente l'école sur les salons.</p>
 <p>En dehors des cours, j'aime le sport, les jeux vidéo et le cinéma.</p></section>${recherche}${contact()}`;
 }
 function categorie(c){
