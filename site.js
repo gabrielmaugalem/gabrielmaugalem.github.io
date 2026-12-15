@@ -39,7 +39,7 @@ function moi(){
 function categorie(c){
   const l = du(c.id);
   return `<section class="titre" style="--c:${c.c}">${c.icone}<h1>${c.nom}</h1></section><section style="--c:${c.c}">${l.length
-  ? l.map(p => `<article class="projet"><h2 style="margin:0">${esc(p.titre)}</h2><p>${esc(p.description)}</p><ul class="technos">${p.technos.map(t => `<li>${esc(t)}</li>`).join("")}</ul>${p.lien || p.site ? `<div class="actions" style="margin-top:1.5rem">${p.site ? `<a class="btn" href="${esc(p.site)}">Voir le site</a>` : ""}${p.lien ? `<a class="btn ${p.site ? "second" : ""}" href="${esc(p.lien)}">Voir le dépôt GitHub</a>` : ""}</div>` : ""}</article>`).join("")
+  ? l.map(p => `<article class="projet"><h2 style="margin:0">${esc(p.titre)}</h2>${p.date ? `<p class="date">Créé en ${esc(p.date.charAt(0).toLowerCase()+p.date.slice(1))}</p>` : ""}<p>${esc(p.description)}</p><ul class="technos">${p.technos.map(t => `<li>${esc(t)}</li>`).join("")}</ul>${p.lien || p.site ? `<div class="actions" style="margin-top:1.5rem">${p.site ? `<a class="btn" href="${esc(p.site)}" target="_blank" rel="noopener">Voir le site</a>` : ""}${p.lien ? `<a class="btn ${p.site ? "second" : ""}" href="${esc(p.lien)}" target="_blank" rel="noopener">Voir le dépôt GitHub</a>` : ""}</div>` : ""}</article>`).join("")
   : `<div class="vide"><h3>Mes premiers projets arrivent bientôt</h3><p>En attendant, les autres catégories sont sur la page d'accueil.</p><a class="btn" href="#">Retour à l'accueil</a></div>`}</section>`;
 }
 const app = document.getElementById("app");

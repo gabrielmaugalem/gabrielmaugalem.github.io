@@ -3,6 +3,7 @@
 // categorie : "bdd", "web", "prog" ou "reseau"
 // lien : le dépôt GitHub ("" si aucun)
 // site : l'adresse du site en ligne (facultatif)
+// date : quand le projet a été créé, ex. "Novembre 2026" (facultatif)
 const PROJETS = [
   {
     categorie: "bdd",
@@ -14,6 +15,7 @@ const PROJETS = [
   {
     categorie: "web",
     titre: "Projet cinéma",
+    date: "Novembre 2026",
     description: "Mini-projet de cours (1WEB), en binôme avec Adem Bourki. Un site de films relié à l'API OMDb : une page d'accueil avec des films à charger au fur et à mesure, une recherche par titre et une fiche détaillée pour chaque film.",
     technos: ["HTML", "CSS", "JavaScript", "API OMDb"],
     lien: "https://github.com/adembourki/mini-projet-cinema-1WEB1----G.MAUGALEM-et-A.BOURKI",
