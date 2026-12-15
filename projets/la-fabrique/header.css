@@ -1,0 +1,274 @@
+@import url("https://fonts.googleapis.com/css2?family=Finger+Paint&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Rye&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Bungee+Shade&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Maiden+Orange&display=swap");
+
+main {
+  font-family: Maiden Orange;
+}
+
+main p {
+  font-size: 25px;
+}
+* {
+  box-sizing: border-box;
+}
+img {
+  max-width: 100%;
+}
+
+section {
+  background-color: whitesmoke;
+}
+
+body {
+  margin: 0%;
+  padding: 7% 0 0 0;
+}
+
+body {
+  font-family: Bungee Shade;
+  background-color: #f5f2eb;
+  overflow-x: hidden;
+  color: #2c302e;
+}
+
+main h2 {
+  font-family: Bungee Shade;
+  display: flex;
+  justify-content: center;
+  color: #2d4a3e;
+}
+h3 {
+  color: #2d4a3e;
+}
+
+.header a {
+  text-decoration: none;
+}
+
+.header a:hover {
+  font-size: 25px;
+  color: #2d4a3e;
+}
+
+.gauche img {
+  display: flex;
+  justify-content: 20vh;
+  gap: 20px;
+  height: 10vh;
+  width: 10vh;
+}
+
+section a {
+  text-decoration: none;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.header {
+  background-color: #efece4;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: 0%;
+  padding: 0%;
+  height: 80px;
+  font-size: 20px;
+}
+
+.header h1 {
+  font-family: Finger Paint;
+  font-size: 25px;
+}
+
+#titre {
+  padding: 0 0 0 0;
+}
+
+.droite {
+  gap: 20px;
+}
+
+.gauche img {
+  display: flex;
+  justify-content: start;
+  gap: 20px;
+  height: 10vh;
+  width: 10vh;
+}
+
+.gauche {
+  display: flex;
+  justify-content: start;
+}
+
+.droite {
+  display: flex;
+  justify-content: center;
+}
+
+footer {
+  margin-top: 50px;
+  margin-bottom: 0%;
+  background: #3a423c;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+footer a {
+  color: #ddd;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: white;
+}
+
+footer img {
+  height: 50px;
+  width: 50px;
+}
+
+footer img:hover {
+  height: 52px;
+  width: 52px;
+}
+iframe {
+  height: 200px;
+  width: 400px;
+}
+
+@media screen and (max-width: 480px) {
+  body {
+    padding-top: 120px;
+  }
+
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .header h1 {
+    font-size: 20px;
+    margin: 5px 0;
+  }
+
+  .gauche,
+  .droite {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .gauche img {
+    height: 40px;
+    width: 40px;
+  }
+
+  .header a:hover {
+    font-size: 20px;
+  }
+
+  main h2 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  main p {
+    font-size: 16px;
+    padding: 0 15px;
+  }
+
+  iframe {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  footer {
+    margin-top: auto;
+    padding: 15px 10px;
+    font-size: 14px;
+  }
+
+  footer a {
+    display: inline-block;
+    margin: 5px;
+  }
+}
+
+@media screen and (min-width: 481px) and (max-width: 1024px) {
+  body {
+    padding-top: 100px;
+  }
+
+  .header {
+    height: auto;
+    padding: 15px 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .header h1 {
+    font-size: 22px;
+  }
+
+  .gauche {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .gauche img {
+    height: 50px;
+    width: 50px;
+    gap: 15px;
+  }
+
+  .droite {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+  }
+
+  main h2 {
+    font-size: 28px;
+  }
+
+  main p {
+    font-size: 20px;
+    padding: 0 20px;
+  }
+
+  iframe {
+    width: 100%;
+    max-width: 700px;
+    height: 380px;
+    display: block;
+    margin: 0 auto;
+  }
+
+  footer {
+    margin-top: 40px;
+    padding: 30px 20px;
+    font-size: 16px;
+  }
+}

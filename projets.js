@@ -20,6 +20,15 @@ const PROJETS = [
     technos: ["HTML", "CSS", "JavaScript", "API OMDb"],
     lien: "https://github.com/adembourki/mini-projet-cinema-1WEB1----G.MAUGALEM-et-A.BOURKI",
     site: "projets/cinema/code/index.html"
+  },
+  {
+    categorie: "web",
+    titre: "La Fabrique",
+    date: "Septembre 2026",
+    description: "Projet de cours (1HTML) : le site d'une association parisienne d'artisans, avec une boutique en ligne. Pages d'accueil, services, artisans, formations et contact, fiches produits et panier, en HTML et CSS.",
+    technos: ["HTML", "CSS"],
+    lien: "",
+    site: "projets/la-fabrique/asso.html"
   }
 ];
 

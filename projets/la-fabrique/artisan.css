@@ -1,0 +1,39 @@
+.selectionner {
+  color: green;
+}
+.wrapper {
+  display: grid;
+  justify-content: center;
+  margin: 50px;
+  grid-template-columns: repeat(1, minmax(100px, 300px));
+  row-gap: 10px;
+  grid-auto-rows: minmax(100px, auto);
+  width: 100%;
+  margin-left: 0%;
+}
+
+.wrapper > div {
+  margin: 10px;
+  padding: 10px;
+}
+
+.wrapper > div > a {
+  text-decoration: none;
+  color: black;
+}
+
+h3 {
+  display: flex;
+  justify-content: center;
+}
+
+.intro p {
+  margin-left: 25px;
+  margin-right: 25px;
+}
+
+@media screen and (max-width: 480px) {
+  main {
+    margin-top: 50px;
+  }
+}

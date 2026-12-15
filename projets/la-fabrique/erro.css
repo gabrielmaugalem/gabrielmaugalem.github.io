@@ -1,0 +1,16 @@
+h1 {
+  display: flex;
+  justify-content: center;
+  margin: 25%;
+  color: rgb(16, 15, 15);
+  margin-bottom: 0%;
+}
+
+header a {
+  text-decoration: none;
+}
+
+p {
+  display: flex;
+  justify-content: center;
+}

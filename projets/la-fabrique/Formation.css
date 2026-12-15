@@ -1,0 +1,103 @@
+.selectionner {
+  color: green;
+}
+.wrapper {
+  display: grid;
+  justify-content: center;
+  margin: 50px;
+  grid-template-columns: repeat(1, minmax(100px, 300px));
+  row-gap: 10px;
+  grid-auto-rows: minmax(100px, auto);
+  width: 100%;
+  margin-left: 0%;
+}
+
+.wrapper > div {
+  margin: 10px;
+  padding: 10px;
+}
+
+.wrapper > .E > a {
+  text-decoration: none;
+  color: rgb(59, 59, 59);
+}
+
+.wrapper > .P > a {
+  text-decoration: none;
+  color: rgb(59, 59, 59);
+}
+.wrapper > .M > a {
+  text-decoration: none;
+  color: rgb(59, 59, 59);
+}
+
+.wrapper > .E {
+  background-color: #faf9f6;
+  text-align: center;
+}
+.wrapper > .P {
+  background-color: #d8d3c9;
+  text-align: center;
+}
+.wrapper > .M {
+  background-color: #b8b1a6;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.bouton-ajouter {
+  background-color: #2d4a3e;
+  color: rgb(141, 142, 124);
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.5 ease-in-out;
+}
+
+.bouton-ajouter:hover {
+  background-color: rgb(64, 127, 59);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+@media screen and (max-width: 480px) {
+  .wrapper {
+    grid-template-columns: 1fr;
+    width: 100%;
+    margin: 0;
+    padding: 1rem;
+    row-gap: 1rem;
+    box-sizing: border-box;
+  }
+
+  .wrapper > div {
+    margin: 0;
+    padding: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .wrapper > .E,
+  .wrapper > .P,
+  .wrapper > .M {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .bouton-ajouter {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+
+  header {
+    margin-bottom: 40px;
+  }
+}
